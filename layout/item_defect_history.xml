@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/item_status_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true" />
+
+    <TextView
+        android:id="@+id/item_status_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/item_status_icon"
+        android:layout_alignTop="@id/item_status_icon"
+        android:layout_alignBottom="@id/item_status_icon"
+        android:gravity="center_vertical"
+        android:layout_marginStart="8dp"
+        android:text="Status"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/item_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/item_status_icon"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="8dp"
+        android:text="Date"/>
+
+    <TextView
+        android:id="@+id/item_defects"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/item_date"
+        android:layout_alignParentStart="true"
+        android:text="Defects: 0"/>
+
+    <TextView
+        android:id="@+id/item_quality"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/item_defects"
+        android:layout_alignParentStart="true"
+        android:text="Quality: 0"/>
+
+</RelativeLayout>
